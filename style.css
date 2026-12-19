@@ -167,3 +167,22 @@ footer p+p{margin-top:10px}
 /* the fanned pages in the hero may poke past the edge on phones: never a sideways scroll */
 html, body { overflow-x: clip; }
 .hero { overflow-x: clip; }
+
+[hidden] { display: none !important; }
+.contact { background: var(--deep); }
+.contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 72px; align-items: start; }
+.contact .lead { margin-bottom: 22px; }
+form { display: grid; gap: 20px; }
+form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+label { display: block; font-weight: 600; font-size: 18px; }
+label small { font-weight: 400; font-size: 17px; color: var(--soft); }
+input, select, textarea { display: block; width: 100%; margin-top: 8px; padding: 13px 14px; min-height: 54px; font: 400 19px/1.4 News, Georgia, serif; color: var(--ink); background: var(--paper); border: 2px solid var(--paper); border-radius: 4px; }
+textarea { resize: vertical; }
+.trap { position: absolute; left: -9999px; width: 1px; min-height: 0; }
+form .btn { justify-self: start; font-family: inherit; cursor: pointer; }
+form .btn:disabled { opacity: .6; cursor: default; }
+form .small { margin: 0; }
+.state { font-weight: 600; color: var(--manila); }
+.state:empty { display: none; }
+.state.bad { color: #ff9d94; }
+@media (max-width: 900px) { .contact-grid, form .two { grid-template-columns: 1fr; } .contact-grid { gap: 36px; } }

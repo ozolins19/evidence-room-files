@@ -7,10 +7,10 @@
 <meta name="description" content="A printable detective game built like a real police case file, and a large-print book of five real cases told from the official record.">
 <meta property="og:title" content="Somebody shot Officer Hadley. You have the file.">
 <meta property="og:description" content="34 pages. 23 evidence photos. One 911 call. Three suspects. A printable detective game from The Evidence Room Files.">
-<meta property="og:url" content="https://ozolins19.github.io/evidence-room-files/">
+<meta property="og:url" content="https://evidenceroomfiles.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://ozolins19.github.io/evidence-room-files/img/share.jpg">
+<meta property="og:image" content="https://evidenceroomfiles.com/img/share.jpg">
 <meta name="theme-color" content="#101b30">
 <link rel="icon" href="img/stamp.png">
 <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,6 +23,7 @@
   <nav>
     <a href="#game">The game</a>
     <a href="#book">The book</a>
+    <a href="#contact" data-contact hidden>Contact</a>
     <a class="pill" href="#order">Order</a>
   </nav>
 </header>
@@ -234,6 +235,37 @@
   </div>
 </section>
 
+<section class="contact" id="contact" hidden>
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Work with us</h2>
+      <p class="lead">Sponsorships, licensing, press, or a case you think we should look at. Tell us who you are and what you have in mind.</p>
+      <p>Bought a file and something is wrong with it? Write here too, and include the name of the product.</p>
+    </div>
+    <form id="form">
+      <div class="two">
+        <label>Your name<input name="name" type="text" autocomplete="name" maxlength="100" required></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" maxlength="150" required></label>
+      </div>
+      <label>Company or channel <small>(optional)</small><input name="company" type="text" autocomplete="organization" maxlength="150"></label>
+      <label>What is it about?
+        <select name="topic">
+          <option>Sponsorship or partnership</option>
+          <option>Licensing or press</option>
+          <option>A case suggestion</option>
+          <option>Help with an order</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Your message<textarea name="message" rows="6" maxlength="5000" required></textarea></label>
+      <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send message</button>
+      <p class="state" id="state" role="status" aria-live="polite"></p>
+      <p class="small">We use your details only to answer you. The form is delivered by Web3Forms, which stores the message and may record your IP address to stop spam.</p>
+    </form>
+  </div>
+</section>
+
 <section class="last">
   <div class="wrap">
     <h2>The lieutenant wants a name <em>and the proof that holds it up.</em></h2>
@@ -246,7 +278,8 @@
 <footer>
   <div class="wrap">
     <p>&copy; 2026 The Evidence Room Files. Case #001 is fictional, and any resemblance to real people or events is a coincidence. For personal use only.</p>
-    <p>This page uses no cookies and collects nothing about you. Payments are handled by Buy Me a Coffee under its own terms and privacy policy.</p>
+    <p>This page uses no cookies and does not track you. If you send us a message, we receive only what you type, through Web3Forms. Payments are handled by Buy Me a Coffee under its own terms and privacy policy.</p>
+    <p data-contact hidden><a href="#contact">Contact us</a></p>
   </div>
 </footer>
 
