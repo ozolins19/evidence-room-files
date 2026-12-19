@@ -23,7 +23,7 @@ const audio = document.getElementById("audio"), bar = document.getElementById("b
       label = document.getElementById("playlabel"), clock = document.getElementById("clock"),
       icon = document.getElementById("playicon"), box = document.getElementById("transcript"),
       rows = [...box.querySelectorAll("p")];
-const LENGTH = 60;
+const LENGTH = 62;
 document.getElementById("play").onclick = () => audio.paused ? audio.play() : audio.pause();
 audio.onplay = () => { label.textContent = "Pause"; icon.setAttribute("d", "M6 4h4v16H6zM14 4h4v16h-4z"); };
 audio.onpause = () => { label.textContent = audio.ended ? "Play it again" : "Keep listening"; icon.setAttribute("d", "M7 4v16l13-8z"); };
