@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case #001: The Quarry Road Stop | The Evidence Room Files</title>
+<meta name="description" content="A printable detective game built like a real police case file, and a large-print book of five real cases told from the official record.">
+<meta property="og:title" content="Somebody shot Officer Hadley. You have the file.">
+<meta property="og:description" content="34 pages. 23 evidence photos. One 911 call. Three suspects. A printable detective game from The Evidence Room Files.">
+<meta property="og:url" content="https://ozolins19.github.io/evidence-room-files/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ozolins19.github.io/evidence-room-files/img/share.jpg">
+<meta name="theme-color" content="#101b30">
+<link rel="icon" href="img/stamp.png">
+<link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top"><img src="img/stamp.png" alt="" width="46" height="46"><span>The Evidence Room Files</span></a>
+  <nav>
+    <a href="#game">The game</a>
+    <a href="#book">The book</a>
+    <a class="pill" href="#order">Order</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Somebody shot Officer Hadley. <em>You have the file.</em></h1>
+      <p class="lead">Case #001 is a detective game you print at home. Read the reports, study the evidence photos, play the 911 call, and prove which of three men pulled the trigger.</p>
+      <div class="cta">
+        <a class="btn" data-buy="game" href="#order">Open the case for $12</a>
+        <a class="btn ghost" href="#call">Hear the 911 call first</a>
+      </div>
+      <p class="small">A fictional case. 1 to 4 players, 60 to 90 minutes, ages 16 and up.</p>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <img class="p1" src="img/cf_24.webp" alt="">
+      <img class="p2" src="img/cf_09.webp" alt="">
+      <img class="p3" src="img/cf_04.webp" alt="">
+      <img class="p4" src="img/cf_01.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="radio" aria-label="Police radio transcript from the case file">
+  <div class="wrap">
+    <div class="radio-head"><span>DOC 05, radio transcript</span><span>Saturday, November 15, 2025</span></div>
+    <ol id="radio">
+      <li><time>23:44:05</time><b>2A14</b><span>2-Adam-14, traffic. Quarry Road at Hollis Feed and Supply. Dark green SUV, one occupant.</span></li>
+      <li><time>23:45:38</time><b>2A14</b><span>Plate's covered in mud and the plate light is out. Making contact.</span></li>
+      <li><time>23:46:31</time><b>2A14</b><span>Driver says no license on him. Gave me a first name only, "Lee." Walking back to run it.</span></li>
+      <li class="hot"><time>23:46:52</time><b>2A14</b><span>Shots fired! Shots fired! I'm hit!</span></li>
+      <li><time>23:47:58</time><b>2A14</b><span>I'm okay. One in the vest, one across the left arm. He hit the post on his way out.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="call" id="call">
+  <div class="wrap call-grid">
+    <div>
+      <h2>At 11:47 PM, a neighbor picks up the phone</h2>
+      <p>This is the recording that comes with the game. Listen once for the story. Then listen again for the two details that matter.</p>
+      <button class="play" id="play" type="button" aria-label="Play the 911 call">
+        <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path id="playicon" d="M7 4v16l13-8z" fill="currentColor"/></svg>
+        <span id="playlabel">Play the 911 call</span><span id="clock">1:01</span>
+      </button>
+      <div class="bar"><i id="bar"></i></div>
+      <audio id="audio" src="911.mp3" preload="none"></audio>
+      <p class="small">The voices are computer-made, like the case. The full transcript is printed in the file.</p>
+    </div>
+    <div class="transcript" id="transcript">
+      <p data-t="0"><b>Dispatch</b>911, what is the address of your emergency?</p>
+      <p data-t="3.97"><b>Caller</b>Yes, I'm at 4417 Quarry Road, across from the old feed store. I just heard shots. Four, I think. Maybe five.</p>
+      <p data-t="13.27"><b>Dispatch</b>Okay ma'am. Are you safe? Are you inside?</p>
+      <p data-t="16.06"><b>Caller</b>I'm inside, at my window. There's a police car out there, lights going. The officer's down by his car, but he's moving.</p>
+      <p data-t="24.22"><b>Dispatch</b>Did you see who did the shooting?</p>
+      <p data-t="25.79"><b>Caller</b>An SUV just tore out of the lot, going east, toward Route 9. I heard a crunch, like it hit something on the way out.</p>
+      <p data-t="34.93"><b>Dispatch</b>What color was the SUV?</p>
+      <p data-t="36.87"><b>Caller</b>Dark. Dark green, I think. Maybe gray. That yellow light out there makes everything look funny. And one of the back lights was out.</p>
+      <p data-t="46.03"><b>Dispatch</b>Which one?</p>
+      <p data-t="47.0"><b>Caller</b>The right one. Only the left one was red.</p>
+      <p data-t="50.46"><b>Dispatch</b>Okay. Officers are on the way. Stay inside, away from the window, and stay on the line with me.</p>
+      <p data-t="56.97"><b>Caller</b>Okay. Okay. Please hurry.</p>
+    </div>
+  </div>
+</section>
+
+<section class="suspects" id="game">
+  <div class="wrap">
+    <h2>Three men. Three stories about 11:46 PM.</h2>
+    <p class="sub">Read what each one told detectives, then pick the man you believe least.</p>
+    <div class="cards">
+      <button type="button" class="sus" data-name="Travis Dunmore">
+        <img src="img/id_dunmore_dmv.webp" alt="DMV photo of Travis Dunmore, a fictional character" loading="lazy">
+        <strong>Travis Dunmore, 38</strong>
+        <span class="role">Owns a dark green SUV</span>
+        <q>It never left the lot. Nobody drove it.</q>
+        <i class="stamp">Suspect</i>
+      </button>
+      <button type="button" class="sus" data-name="Lyle Brannock">
+        <img src="img/id_brannock_front.webp" alt="Booking photo of Lyle Brannock, a fictional character" loading="lazy">
+        <strong>Lyle Brannock, 44</strong>
+        <span class="role">On parole, and a cousin</span>
+        <q>I was at the Quik Stop at quarter to twelve. Here, I kept the receipt.</q>
+        <i class="stamp">Suspect</i>
+      </button>
+      <button type="button" class="sus" data-name="Corey Vance">
+        <img src="img/id_vance_front.webp" alt="Booking photo of Corey Vance, a fictional character" loading="lazy">
+        <strong>Corey Vance, 29</strong>
+        <span class="role">Threatened the officer online</span>
+        <q>I was angry about my DUI. It was stupid. I'd never hurt anybody.</q>
+        <i class="stamp">Suspect</i>
+      </button>
+    </div>
+    <div class="verdict" id="verdict" aria-live="polite" hidden>
+      <p id="verdict-text"></p>
+      <a class="btn" data-buy="game" href="#order">Get the evidence for $12</a>
+    </div>
+  </div>
+</section>
+
+<section class="inside">
+  <div class="wrap">
+    <h2>Everything the department has, on your kitchen table</h2>
+    <div class="inside-grid">
+      <figure class="big"><img src="img/s_night.webp" alt="Illustrated evidence photo: the feed store lot at night with a patrol car" loading="lazy"><figcaption>Photo 13. The lot on Quarry Road, 12:44 AM.</figcaption></figure>
+      <figure><img src="img/e01_casings.webp" alt="Illustrated evidence photo: casings beside numbered markers" loading="lazy"><figcaption>Four casings, four markers.</figcaption></figure>
+      <figure><img src="img/e04_post_scrape.webp" alt="Illustrated evidence photo: green paint on a concrete post" loading="lazy"><figcaption>Fresh paint on the exit post.</figcaption></figure>
+    </div>
+    <div class="spec">
+      <div>
+        <h3>In the download</h3>
+        <ul>
+          <li>34-page case file (PDF, US Letter)</li>
+          <li>23 numbered evidence photos</li>
+          <li>Witness statements and suspect interviews</li>
+          <li>Dispatch log, scene map, lab reports</li>
+          <li>The 911 call (MP3)</li>
+          <li>A detective notes page for your theory</li>
+          <li>A separate solution file</li>
+        </ul>
+      </div>
+      <div>
+        <h3>How you play</h3>
+        <p class="q"><span>Who is lying about the time?</span> Write it down, then open Envelope 1.</p>
+        <p class="q"><span>Whose car was at the scene?</span> Write it down, then open Envelope 2.</p>
+        <p class="q"><span>Who fired, and what proves it?</span> Open Envelope 3.</p>
+        <p>Every clue is inside the file. You never need the internet, an app or a lucky guess. No gore: the officer goes home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="cover"><img src="img/book.jpg" alt="Book cover: Officers Under Fire, five real cases from The Evidence Room Files, large print edition" loading="lazy"></div>
+    <div>
+      <p class="real">The game is fiction. The book is not.</p>
+      <h2>Officers Under Fire</h2>
+      <p class="lead">Five real American police cases, rebuilt minute by minute from body cameras, 911 calls, dispatch radio, reports and courtroom testimony. No invented dialogue.</p>
+      <ol class="cases">
+        <li><b>Seven Shots at the Casey's</b><span>Coggon, Iowa, 2021</span></li>
+        <li><b>A Call About a Pair of Jeans</b><span>Joplin, Missouri, 2022</span></li>
+        <li><b>The Kitchen Table</b><span>Cyrus, Minnesota, 2023</span></li>
+        <li><b>The Last Man Standing</b><span>Fargo, North Dakota, 2023</span></li>
+        <li><b>The Girl in the Bathroom</b><span>Ontario, Ohio, 2024</span></li>
+      </ol>
+      <a class="btn" data-buy="book" href="#order">Get the book for $7</a>
+      <p class="small">150 large-print pages. PDF and EPUB, for any phone, tablet, computer or e-reader.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <article class="page">
+      <h3>The Door</h3>
+      <p>The rain had been coming in sideways all evening. By ten o'clock on Sunday night, the parking lot of the Casey's General Store in Coggon, Iowa, was black and shining under the canopy lights.</p>
+      <p>A Linn County sheriff's deputy stepped out of his squad car and walked toward the glass doors. As he reached for the door, he saw a man standing on the other side of the glass. He was not shopping. He was not at the counter. He was standing just inside the entrance, facing the door, as if he had been waiting for it to open.</p>
+      <p class="from">From Case 1. The book is set in type this easy to read.</p>
+    </article>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap">
+    <h2>Pick up your file</h2>
+    <div class="offers">
+      <article>
+        <img src="img/cf_01.webp" alt="" loading="lazy">
+        <h3>Case #001: The Quarry Road Stop</h3>
+        <p>The printable detective game with the 911 call and solution.</p>
+        <p class="price">$12</p>
+        <a class="btn" data-buy="game" href="#">Buy the game</a>
+      </article>
+      <article>
+        <img src="img/book.jpg" alt="" loading="lazy">
+        <h3>Officers Under Fire</h3>
+        <p>Five real cases in large print, as PDF and EPUB.</p>
+        <p class="price">$7</p>
+        <a class="btn" data-buy="book" href="#">Buy the book</a>
+      </article>
+    </div>
+    <p class="pay">You pay once, by card, on Buy Me a Coffee. Your files are ready to download right after checkout. Nothing is shipped.</p>
+  </div>
+</section>
+
+<section class="channel">
+  <div class="wrap channel-grid">
+    <div>
+      <h2>From the channel that lets the record talk</h2>
+      <p>The Evidence Room Files rebuilds police cases from body cameras, 911 calls and court records. Every game and book you buy helps us make the next one.</p>
+      <a class="btn ghost" href="https://www.youtube.com/@TheEvidenceRoomFiles-YTTV" rel="noopener">Watch on YouTube</a>
+    </div>
+    <img src="img/stamp.png" alt="The Evidence Room Files stamp" loading="lazy">
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap narrow">
+    <h2>Before you order</h2>
+    <details><summary>Is Case #001 based on a real case?</summary><p>No. The town, the police department and every person in the game are invented. The book is the opposite: five real cases, told from official records, with a source list after each one.</p></details>
+    <details><summary>Do I need to print it?</summary><p>It plays best on paper, because you can spread the pages out and seal the envelopes. Black-and-white printing works. You can also read it on a tablet or a TV and print only the notes page and the envelopes.</p></details>
+    <details><summary>Will it fit A4 paper?</summary><p>Yes. The file is US Letter. On A4, choose "Fit to page" when you print.</p></details>
+    <details><summary>Can I play alone?</summary><p>Yes. It works well solo, and just as well with up to four people arguing over the receipt.</p></details>
+    <details><summary>Will there be more cases?</summary><p>Yes. Case #001 is the first in a series. Every case stands alone, with its own town, its own suspects and one answer, so you can start with any of them.</p></details>
+    <details><summary>Are the photos real?</summary><p>The game's evidence photos and portraits are illustrations made with an AI image tool and edited by us. They show invented people and places.</p></details>
+    <details><summary>How was the book written?</summary><p>From our own case research: released video, radio, reports and court records. We used an AI writing tool to draft it and checked it against those records. Every chapter ends with a list of its sources.</p></details>
+    <details><summary>What if something is wrong with my download?</summary><p>Reply to your receipt or send us a message on Buy Me a Coffee and we will fix it. These are digital files, so we can't take returns.</p></details>
+  </div>
+</section>
+
+<section class="last">
+  <div class="wrap">
+    <h2>The lieutenant wants a name <em>and the proof that holds it up.</em></h2>
+    <a class="btn" data-buy="game" href="#order">Open the case for $12</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 The Evidence Room Files. Case #001 is fictional, and any resemblance to real people or events is a coincidence. For personal use only.</p>
+    <p>This page uses no cookies and collects nothing about you. Payments are handled by Buy Me a Coffee under its own terms and privacy policy.</p>
+  </div>
+</footer>
+
+<a class="sticky btn" id="sticky" data-buy="game" href="#order">Open the case, $12</a>
+<script src="app.js"></script>
+</body>
+</html>
