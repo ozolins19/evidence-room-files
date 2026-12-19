@@ -2,6 +2,7 @@
 const BUY = {
   game: "https://buymeacoffee.com/evidenceroomfiles/e/612500",
   book: "https://buymeacoffee.com/evidenceroomfiles/e/612503",
+  bundle: "https://buymeacoffee.com/evidenceroomfiles/e/612511",
 };
 document.querySelectorAll("[data-buy]").forEach(a => {
   const url = BUY[a.dataset.buy];
