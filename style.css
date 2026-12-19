@@ -186,3 +186,11 @@ form .small { margin: 0; }
 .state:empty { display: none; }
 .state.bad { color: #ff9d94; }
 @media (max-width: 900px) { .contact-grid, form .two { grid-template-columns: 1fr; } .contact-grid { gap: 36px; } }
+
+/* scan code in the hero: for people on a TV or computer, hidden on phones and tablets */
+.scan { display: flex; align-items: center; gap: 24px; margin: 0 0 34px; }
+.scan img { width: clamp(150px, 11vw, 200px); height: auto; flex: none; border-radius: 4px; }
+.scan p { margin: 0; max-width: 15em; font-size: 22px; line-height: 1.35; color: var(--paper); }
+.scan b { display: block; color: var(--manila); }
+@media (min-width: 901px) { .hero { padding: 48px 0 84px; } .hero-side .fan { width: 82%; margin: 0 auto; } }
+@media (max-width: 900px) { .scan { display: none; } }
