@@ -177,6 +177,149 @@ CASES = [
               "News reports by KTVU FOX 2, KPIX CBS News Bay Area, ABC7 News Bay Area, KRON4, NBC Bay Area, KCRA 3, KSBW, KQED, the San Francisco Chronicle, the Mercury News and Police1"],
   "links": [],
  },
+ {
+  "slug": "cyrus-minnesota-deputy-josh-owen-shooting-2023",
+  "vid": "NfhEJP1BoIE", "len": "20:04",
+  "title": "Cyrus, Minnesota: Deputy Josh Owen Shot in a Kitchen, the Bodycam (April 15, 2023)",
+  "short": "He Shot a Deputy in His Kitchen. The Bodycam Shows What Happened Next",
+  "meta": "Cyrus, Minnesota, April 15, 2023: Pope County Deputy Josh Owen was killed at a domestic call on his 44th birthday. Body and squad cameras, radio and interviews from the Minnesota BCA case file.",
+  "facts": [("Date", "April 15, 2023"), ("Place", "Stromen Street, Cyrus, Pope County, Minnesota"), ("Agency", "Pope County Sheriff's Office and Starbuck Police; investigated by the Minnesota BCA"),
+            ("Outcome", "Deputy Josh Owen was killed; the gunman died; the Pope County Attorney found the use of force justified")],
+  "story": [
+   "On Saturday evening, April 15, 2023, his 44th birthday, Pope County Sheriff's Deputy Josh Owen, Deputy Brody Merrill and Starbuck police officer Alex Olson answered a third-party domestic call at an apartment on Stromen Street in Cyrus, Minnesota.",
+   "Our video follows the call from the beginning, from the Minnesota Bureau of Criminal Apprehension's closed case file: the dispatch radio, the squad cameras on the drive, Deputy Owen's microphone inside the kitchen as he talks with the man at the table, the three body cameras at 7:33 PM, the radio after the shots, and the BCA's recorded interviews with Deputy Merrill and with the neighbor who called 911.",
+   "The man, Bryan Nygard, 34, drew a .45 pistol when he was told to stand up. The shooting lasted about eight seconds; the state crime lab matched 26 shots. Deputy Merrill's vest stopped one round, and the backup gun on Officer Olson's ankle stopped another.",
+  ],
+  "status": "Deputy Josh Owen was pronounced dead at Glacial Ridge Hospital in Glenwood that night. Bryan Nygard died at the scene. In July 2023 the Pope County Attorney found the deputies' use of force justified. In memory of Deputy Joshua Owen, Pope County Sheriff's Office, end of watch April 15, 2023.",
+  "chapters": """0:00 "Can you stand up for me?" - Cyrus, Minnesota
+0:56 Part 1 - The call: the neighbor who dialed 911
+1:44 The dispatch radio and the drive
+4:38 Part 2 - Code four
+5:58 Deputy Merrill: what she told him
+7:51 Part 3 - The microphone: inside the kitchen
+9:56 7:32 PM, his body camera
+10:52 After the shots: the radio
+13:22 Part 4 - Eight seconds
+15:26 Part 5 - CPR
+17:03 Part 6 - The apartment
+17:33 Part 7 - What went right, and where the risk was
+18:42 Part 8 - Glenwood""",
+  "sources": ["Minnesota Bureau of Criminal Apprehension, case 2023-368, closed case file obtained by records request: body-worn and squad-camera video of Deputy Josh Owen, Deputy Brody Merrill and Officer Alex Olson, merged radio traffic, interview audio and the investigative report",
+              "Pope County Sheriff's Office and BCA news conference of April 16, 2023",
+              "Pope County Attorney Neil Nelson's decision of July 2023, as reported by WCCO and Alpha News",
+              "News reports by KARE 11, WCCO, FOX 9, KSTP, the Alexandria Echo Press, Patch and Police1"],
+  "links": [],
+ },
+ {
+  "slug": "lexington-kentucky-trooper-shot-airport-traffic-stop-2025",
+  "vid": "3R1IOQ4ZPb0", "len": "17:40",
+  "title": "Lexington, Kentucky: A Trooper Shot at an Airport Traffic Stop, the Bodycam and Dashcam (July 13, 2025)",
+  "short": "He Shot a Trooper at an Airport Traffic Stop. The Bodycam Shows What Happened Next",
+  "meta": "Lexington, Kentucky, July 13, 2025: Trooper Jude Remilien was shot from the back seat of a pickup on Terminal Drive at Blue Grass Airport. His dashcam and body camera, released by Kentucky State Police.",
+  "facts": [("Date", "July 13, 2025"), ("Place", "Terminal Drive, Blue Grass Airport, Lexington, Kentucky"), ("Agency", "Kentucky State Police; Lexington Police Department"),
+            ("Outcome", "The trooper survived and returned to duty; the gunman was shot and killed by Lexington officers")],
+  "story": [
+   "At 11:35 on Sunday morning, July 13, 2025, Kentucky State Police Trooper Jude Remilien stopped a black pickup on Terminal Drive, the road into Blue Grass Airport, after a license plate reader alert. Forty seconds after he asked the back seat for identification, shots came from inside the truck and hit him in the leg.",
+   "Our video uses his own dashcam and body camera, released by the Kentucky State Police: the stop, the shots from both cameras, the pickup's driver who refused to run, and the family on their way to a flight who kept the trooper alive with two belts until an airport police officer arrived with a real tourniquet.",
+   "The gunman, Guy House, 47, drove away. Lexington police say he carjacked a woman at a retirement community and went to Richmond Road Baptist Church, where he killed Beverly Gumm, 72, and her daughter Christina Combs, 34, and wounded two other people, before three Lexington officers shot and killed him.",
+  ],
+  "status": "Trooper Jude Remilien survived and went back to full duty on January 28, 2026. Guy House was killed by Lexington police the same day. The Kentucky State Police investigated. In memory of Beverly Gumm and Christina Combs.",
+  "chapters": """0:00 Shots from the back seat - Lexington, Kentucky
+1:02 Part 1 - The plate reader: Terminal Drive, 11:34 AM
+2:19 Part 2 - The back window: the shots
+3:26 Part 3 - Shot in the leg: both cameras
+5:39 Part 4 - The belt: strangers in the grass
+9:30 Part 5 - I'm not going to run: the driver, and the airport officer
+12:56 Part 6 - Sixteen miles: Richmond Road Baptist Church
+14:20 Part 7 - The man in the back seat
+15:18 Part 8 - What went right, and where the risk was
+16:18 Part 9 - The trooper""",
+  "sources": ["Kentucky State Police: Trooper Jude Remilien's dashcam and body-camera release, October 23, 2025",
+              "Lexington Police Department: news conferences of July 13 and 14, 2025; officer names released July 19, 2025",
+              "News reports by WKYT, WLKY, WHAS11, FOX 56, LEX 18, WTVQ and Police1"],
+  "links": [],
+ },
+ {
+  "slug": "fort-smith-arkansas-officer-shot-dwi-stop-2026",
+  "vid": "4ybg6mBLfRw", "len": "18:59",
+  "title": "Fort Smith, Arkansas: An Officer Shot in the Neck at a DWI Stop, the Bodycam (May 17, 2026)",
+  "short": "He Shot a Rookie Officer in the Neck. The Bodycam Shows What Happened Next",
+  "meta": "Fort Smith, Arkansas, May 17, 2026: Officer Kyle Newman was shot in the neck at a DWI stop at McClure Amphitheater. His body camera, police radio and the prosecutor's ruling.",
+  "facts": [("Date", "May 17, 2026"), ("Place", "McClure Amphitheater and Interstate 540, Fort Smith, Arkansas"), ("Agency", "Fort Smith Police Department; investigated by the Arkansas State Police"),
+            ("Outcome", "The officer survived and returned to work; the driver died; the prosecutor ruled the officers who fired were justified")],
+  "story": [
+   "Just after 1 a.m. on Sunday, May 17, 2026, Fort Smith Officer Kyle Newman walked up to a white pickup stuck in a ditch at McClure Amphitheater, a city park that had closed at 10. Eleven minutes into a DWI investigation, the driver climbed back into his truck, and a single gunshot hit Officer Newman in the neck. He fired back as he fell.",
+   "Our video is built on his own body camera, released by the Fort Smith Police Department, minute by minute: the stop, the eye test, the call for a second officer, the seven seconds at the driver's door, and what happened next on Interstate 540, from police radio, a witness's helmet camera and the prosecutor's letter.",
+  ],
+  "status": "Joshua Keller, 27, of Fort Smith, died at the end of the pursuit. Prosecuting Attorney Daniel Shue ruled that the four officers who fired were justified under Arkansas law; the Arkansas State Police investigated. Officer Newman spent weeks in intensive care, went home on June 10, 2026, received the department's Medal of Valor and a Purple Heart, and returned to work.",
+  "chapters": """0:00 Shot in the neck - Fort Smith, Arkansas
+0:45 Part 1 - The ditch: McClure Amphitheater, 1:08 AM
+3:00 Part 2 - The park closes at ten: the eye test
+5:59 Part 3 - Meet me on three: the call for a second officer
+8:24 Part 4 - Detained
+9:30 Part 5 - Seven seconds: the shot, replayed
+10:44 Part 6 - Officer down
+12:41 Part 7 - Ninety-five miles an hour: the chase on I-540
+16:05 Part 8 - What went right, and where the risk was
+17:13 Part 9 - The officer""",
+  "sources": ["Fort Smith Police Department: Officer Kyle Newman's body-camera release (September 14, 2026), news conference of May 17, 2026",
+              "Fort Smith police radio",
+              "Prosecuting Attorney Daniel Shue's letter of September 3, 2026, as reported by the Arkansas Democrat-Gazette",
+              "Arkansas State Police statement",
+              "News reports by 5NEWS (KFSM) and 40/29 News (KHBS)"],
+  "links": [],
+ },
+ {
+  "slug": "coggon-iowa-deputy-shot-caseys-2021",
+  "vid": "l-j8n9p48wM", "len": "18:47",
+  "title": "Coggon, Iowa: A Deputy Shot Seven Times at a Casey's, the Store Cameras and Dash Cam (June 20, 2021)",
+  "short": "He Shot a Deputy 7 Times. The Store Cameras Show What Happened Next",
+  "meta": "Coggon, Iowa, June 20, 2021: Linn County Deputy Will Halverson was shot seven times answering a robbery alarm at a Casey's. Store and dash cameras, the manhunt, the trial and the sentence.",
+  "facts": [("Date", "June 20, 2021"), ("Place", "Casey's General Store, Coggon, Linn County, Iowa"), ("Agency", "Linn County Sheriff's Office"),
+            ("Outcome", "Convicted of attempted murder of a peace officer; sentenced to up to 92 years")],
+  "story": [
+   "On June 20, 2021, Linn County Deputy Will Halverson answered a robbery alarm at a Casey's gas station in Coggon, Iowa. The robber was waiting inside the door. The deputy was shot seven times, and the gunman took his gun.",
+   "A deputy's dash cam followed the van to a closed bridge. A 14-hour manhunt followed; it ended when a KCRG news crew spotted a man walking along the highway.",
+   "Our video tells it in the order it happened: the store's kitchen camera and the 911 call, the dash cam chase, the deputy's own words, and the trial, as shown in the State's exhibits and courtroom video.",
+  ],
+  "status": "Stanley Donahue, of Chicago, was convicted on February 21, 2023 of attempted murder of a peace officer and nine other counts, and was sentenced on May 5, 2023 to up to 92 years in prison. Deputy Will Halverson survived.",
+  "chapters": """0:00 Deputy shot at a Casey's in Coggon, Iowa - the store cameras
+1:58 The robbery, the walk-in cooler and the 911 call
+5:27 The deputy walks in - "please don't kill me"
+8:04 Dash cam: the chase to the closed bridge
+11:20 The 14-hour manhunt and the TV news crew
+13:58 The trial, the verdict and the sentence""",
+  "sources": ["Trial testimony and State's exhibits as published by The Gazette (Cedar Rapids), February 2023",
+              "KCRG-TV9 trial and verdict coverage",
+              "Linn County Sheriff's Office statements, as reported by KWWL, Local 5 WOI and the Associated Press",
+              "Iowa's News Now interviews with Deputy Will Halverson"],
+  "links": [],
+ },
+ {
+  "slug": "joplin-missouri-officers-shot-2022",
+  "vid": "GPFnOIitrhc", "len": "19:54",
+  "title": "Joplin, Missouri: Two Officers Killed After a Call About Jeans, the Bodycam (March 8, 2022)",
+  "short": "He Shot Two Joplin Officers. The Bodycam Shows What Happened Next",
+  "meta": "Joplin, Missouri, March 8, 2022: a call about a $180 pair of jeans ended with Cpl. Ben Cooper and Officer Jake Reed killed and Officer Rick Hirshey wounded. Bodycam, in-car camera, 911 and radio.",
+  "facts": [("Date", "March 8, 2022"), ("Place", "Joplin, Missouri"), ("Agency", "Joplin Police Department; investigated by the Missouri State Highway Patrol"),
+            ("Outcome", "Cpl. Ben Cooper and Officer Jake Reed were killed; Officer Rick Hirshey was wounded; the gunman was killed by officers")],
+  "story": [
+   "On March 8, 2022, two Joplin, Missouri police officers answered a call about a $180 pair of jeans. Officer Jake Reed's body camera recorded the man he asked to sit down on a curb, and what followed: a struggle, a stolen patrol car, a chase with shots fired at officers, and a white minivan where a third officer drove straight toward the gunfire.",
+   "Our video uses the body camera, in-car camera, 911 and radio audio released by the Joplin Police Department and narrated by Chief Sloan Rowland. The moment the two officers were shot is not shown in the release; the chief describes it. Everything about the man on the curb is told as police describe it.",
+  ],
+  "status": "Cpl. Ben Cooper, 46, and Officer Jake Reed, 27, were killed. Officer Rick Hirshey, 53, was wounded and later returned to duty. The gunman was shot and killed by officers at the end of the chase.",
+  "chapters": """0:00 Asked to sit down - the Joplin police bodycam
+1:39 The 911 call from The Buckle
+6:30 The curb - Officer Reed's bodycam
+8:34 The stolen patrol car chase on Range Line Road
+11:37 The white minivan - Officer Hirshey's dashcam
+14:43 Cpl. Ben Cooper, Officer Jake Reed and Officer Rick Hirshey""",
+  "sources": ["Joplin Police Department video release narrated by Chief Sloan Rowland (July 22, 2022, released under the Missouri Sunshine Law): body camera, in-car camera, 911 and radio audio",
+              "City of Joplin news conferences of March 9 and March 10, 2022",
+              "Missouri State Highway Patrol and Jasper County Prosecuting Attorney findings, as reported by KZRG and the Joplin Globe",
+              "News reports by KOAM, KSNF/KODE, KY3, KSDK, FOX4 Kansas City and 5NEWS"],
+  "links": [],
+ },
 ]
 
 e = html.escape
