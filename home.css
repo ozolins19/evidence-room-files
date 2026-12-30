@@ -180,3 +180,10 @@ footer p+p{margin-top:10px}
 }
 .files{background:var(--deep)}
 .files .sub{margin-top:-14px}
+.signup{background:var(--manila);color:var(--ink);padding:64px 0}
+.signup-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.signup h2{margin-bottom:12px}
+.signup p{font-size:22px}
+.signup .fine{color:#4b4636;font-size:17px}
+.signup .state.bad{color:#9b1c14}
+@media(max-width:820px){.signup-grid{grid-template-columns:1fr;gap:20px}}

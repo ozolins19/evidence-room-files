@@ -205,7 +205,7 @@ def head(title, desc, url, img, extra=""):
 <meta name="theme-color" content="#101b30">
 <link rel="icon" href="/img/stamp.png">
 <link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/home.css?v=202612301500">
+<link rel="stylesheet" href="/home.css?v=202612301700">
 {extra}</head>
 <body>
 
@@ -221,6 +221,22 @@ def head(title, desc, url, img, extra=""):
 """
 
 
+SIGNUP = """<section class="signup" hidden>
+  <div class="wrap signup-grid">
+    <div>
+      <h2>Get the next case by email</h2>
+      <p>One short email a week with the newest case. Free. Unsubscribe with one click.</p>
+    </div>
+    <form>
+      <label>Your email<input name="email" type="email" autocomplete="email" maxlength="150" required></label>
+      <button class="btn" type="submit">Send me the next case</button>
+      <p class="state" role="status" aria-live="polite"></p>
+      <p class="fine">We use your address only for this email. Sign-ups are handled by MailerLite.</p>
+    </form>
+  </div>
+</section>
+"""
+
 FOOT = f"""
 <footer>
   <div class="wrap">
@@ -230,6 +246,7 @@ FOOT = f"""
   </div>
 </footer>
 <script src="/case.js?v=202612301500"></script>
+<script src="/signup.js?v=202612301800"></script>
 </body>
 </html>
 """
@@ -254,7 +271,7 @@ def case_page(c, others):
     <img src="/img/v/{c['vid']}.webp" alt="" width="960" height="540"><b class="playbig" aria-hidden="true"></b><i class="len">{c['len']}</i>
   </button>
 </div>
-<p class="watch"><a class="btn" href="{watch}" rel="noopener">Watch on YouTube</a> <span>The full case, {c['len']}, free.</span></p>
+<p class="watch"><a class="btn" href="{watch}" rel="noopener">Watch on YouTube</a> <a class="btn ghost" href="{YT}?sub_confirmation=1" rel="noopener">Subscribe free</a> <span>The full case, {c['len']}, free.</span></p>
 ''')
     out.append("<h2>What happened</h2>\n" + "".join(f"<p>{e(p)}</p>\n" for p in c["story"]))
     out.append("<h2>Where the case stands</h2>\n" + f"<p>{e(c['status'])}</p>\n")
@@ -279,6 +296,7 @@ def case_page(c, others):
     for o in others:
         out.append(f'<li><a href="/case/{o["slug"]}/"><span class="thumb"><img src="/img/v/{o["vid"]}.webp" alt="" loading="lazy" width="960" height="540"></span><strong>{e(o["short"])}</strong></a></li>\n')
     out.append("</ul>\n</div>\n</main>\n")
+    out.append(SIGNUP)
     out.append(FOOT)
     return "".join(out)
 
@@ -294,7 +312,7 @@ def list_page():
     for c in CASES:
         place = dict(c["facts"])["Place"]
         out.append(f'<li><a href="/case/{c["slug"]}/"><span class="thumb"><img src="/img/v/{c["vid"]}.webp" alt="" loading="lazy" width="960" height="540"><i class="len">{c["len"]}</i></span><strong>{e(c["short"])}</strong><span class="sub">{e(place)} &middot; {e(dict(c["facts"])["Date"])}</span></a></li>\n')
-    out.append("</ul>\n</div>\n</main>\n" + FOOT)
+    out.append("</ul>\n</div>\n</main>\n" + SIGNUP + FOOT)
     return "".join(out)
 
 

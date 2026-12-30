@@ -15,7 +15,7 @@
 <link rel="icon" href="img/stamp.png">
 <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://evidenceroomfiles.com/">
-<link rel="stylesheet" href="home.css?v=202612301500">
+<link rel="stylesheet" href="home.css?v=202612301700">
 </head>
 <body>
 
@@ -113,6 +113,21 @@
   </div>
 </section>
 
+<section class="signup" hidden>
+  <div class="wrap signup-grid">
+    <div>
+      <h2>Get the next case by email</h2>
+      <p>One short email a week with the newest case. Free. Unsubscribe with one click.</p>
+    </div>
+    <form>
+      <label>Your email<input name="email" type="email" autocomplete="email" maxlength="150" required></label>
+      <button class="btn" type="submit">Send me the next case</button>
+      <p class="state" role="status" aria-live="polite"></p>
+      <p class="fine">We use your address only for this email. Sign-ups are handled by MailerLite.</p>
+    </form>
+  </div>
+</section>
+
 <section class="tv">
   <div class="wrap tv-grid">
     <img src="img/qr.svg" alt="QR code that opens evidenceroomfiles.com" width="200" height="200">
@@ -191,5 +206,6 @@
 </footer>
 
 <script src="home.js?v=202612301200"></script>
+<script src="signup.js?v=202612301800"></script>
 </body>
 </html>
