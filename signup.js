@@ -1,6 +1,6 @@
 // Email sign-up ("Get the next case by email"). The boxes stay hidden until FORM_URL is set.
 // FORM_URL = the MailerLite form's subscribe address: https://assets.mailerlite.com/jsonp/<account id>/forms/<form id>/subscribe
-const FORM_URL = "https://assets.mailerlite.com/jsonp/2894582/forms/208275815229556453/subscribe";
+const FORM_URL = ""; // off until a non-home postal address is set in MailerLite; was https://assets.mailerlite.com/jsonp/2894582/forms/208275815229556453/subscribe
 if (FORM_URL) {
   document.querySelectorAll(".signup").forEach(box => {
     box.hidden = false;
