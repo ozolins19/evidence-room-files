@@ -320,6 +320,164 @@ CASES = [
               "News reports by KOAM, KSNF/KODE, KY3, KSDK, FOX4 Kansas City and 5NEWS"],
   "links": [],
  },
+ {
+  "slug": "cameron-wisconsin-officers-killed-traffic-stop-2023",
+  "vid": "PqhCyJZ_L8U", "len": "20:16",
+  "title": "Cameron, Wisconsin: Officers Hunter Scheel and Emily Breidenbach Killed at a Traffic Stop, the Bodycam (April 8, 2023)",
+  "short": "Bodycam Shows a Rifle Attack on 2 Wisconsin Officers in 45 Seconds",
+  "meta": "Cameron, Wisconsin, April 8, 2023: Chetek Officer Emily Breidenbach and Cameron Officer Hunter Scheel were killed at a traffic stop on County Highway SS. Bodycam, security camera, 911, radio and drone from the Wisconsin DOJ file.",
+  "facts": [("Date", "April 8, 2023"), ("Place", "County Highway SS, just outside Cameron, Barron County, Wisconsin"), ("Agency", "Cameron and Chetek Police; investigated by the Wisconsin DOJ Division of Criminal Investigation"),
+            ("Outcome", "Officer Emily Breidenbach, 32, and Officer Hunter Scheel, 23, were killed; the driver, Glenn Perry, 50, died at the hospital; the District Attorney found both officers acted lawfully")],
+  "story": [
+   "On the afternoon of April 8, 2023, Chetek Officer Emily Breidenbach and Cameron Officer Hunter Scheel stopped a man on County Highway SS, just outside Cameron, Wisconsin. The day before, every officer in Barron County had been warned about him. They waited for each other and treated it as a high-risk stop. When he opened his door, he had an AR-15 rifle. In about 45 seconds, both officers were down.",
+   "Our video uses the record released by the Wisconsin Department of Justice: Officer Scheel's body camera, a security camera across the road, the radio and the alert about the driver, the whole 911 call from a driver who stopped, the dispatchers' phone lines, the deputies who came next, the medical helicopter calls and the investigators' drone. Officer Breidenbach's body camera and both dash cameras were not part of the release; what happened at her car comes from the District Attorney's report.",
+  ],
+  "status": "Officer Emily Breidenbach, 32, and Officer Hunter Scheel, 23, were killed. Glenn Perry, 50, died at the hospital from a bullet to the leg. In May 2023 the Barron County District Attorney found that both officers acted lawfully, in self-defense and in defense of others.",
+  "chapters": """0:00 County Highway S S, Cameron - April 8, 2023
+2:02 Part 1 - Highway S S
+2:41 Part 2 - Forty Five Seconds
+3:51 Part 3 - The Shoulder
+9:08 Part 4 - The Rifle On The Ground
+14:11 Part 5 - The Warning
+17:48 Part 6 - The Report""",
+  "sources": ["Wisconsin Department of Justice, Division of Criminal Investigation - released case file 23-2826: body-worn cameras, a squad camera, a security camera, the drone, 3D scans of the squad cars, radio and the 911 call",
+              "Barron County District Attorney Brian H. Wright, report of May 19, 2023",
+              "Wisconsin DOJ release of April 10, 2023",
+              "Reports by the Associated Press, WPR, FOX 9 and the Leader-Telegram"],
+  "links": [],
+ },
+ {
+  "slug": "chicago-dexter-reed-seat-belt-stop-96-shots-2024",
+  "vid": "o8Yiav60RCw", "len": "19:35",
+  "title": "Chicago: Dexter Reed Seat Belt Stop, 96 Shots in 41 Seconds, the Bodycam (March 21, 2024)",
+  "short": "Seat Belt Traffic Stop Turns Into 96 Shots in 41 Seconds",
+  "meta": "Chicago, March 21, 2024: a seat belt stop at Ferdinand and Avers. Dexter Reed raised his window, an officer was shot, and four officers fired about 96 times in 41 seconds. Bodycam, home camera, 911 and radio from COPA.",
+  "facts": [("Date", "March 21, 2024"), ("Place", "Ferdinand Street and Avers Avenue, West Side, Chicago, Illinois"), ("Agency", "Chicago Police Department; investigated by the Civilian Office of Police Accountability (COPA)"),
+            ("Outcome", "Officer Gregory Saint Louis was shot in the arm and survived; Dexter Reed, 26, died; the State's Attorney said no officer would be charged")],
+  "story": [
+   "Just after six in the evening on March 21, 2024, five Chicago police tactical officers in plain clothes and vests stopped a white GMC at Ferdinand Street and Avers Avenue on the West Side. The reason given was a seat belt. The driver, Dexter Reed, 26, lowered a window and then raised it again. For eighteen seconds officers shouted at him to unlock the doors. Then came the first shot.",
+   "Our video uses the record released by COPA: the officers' body cameras put back on one clock, a camera on a house at the corner, a neighbor's phone, the 911 calls, the police radio, a patrol car that heard the shots from another street and the city's gunshot sensors. COPA said in April 2024 that the evidence it had seen appeared to confirm that Mr. Reed fired first, and that four officers returned fire approximately 96 times in 41 seconds. No wound or medical care is shown.",
+  ],
+  "status": "Officer Gregory Saint Louis was shot in the arm and survived. Dexter Reed was pronounced dead at Mount Sinai Hospital. On August 13, 2025, Cook County State's Attorney Eileen O'Neill Burke said no officer would be charged. In April 2024 COPA's chief had raised serious concerns about the validity of the traffic stop, and in February 2026 the Chicago Sun-Times reported that COPA had sustained one of fifteen allegations, for excessive force.",
+  "chapters": """0:00 "Roll the windows down" - Chicago, March 21, 2024
+1:55 Part 1 - The Stop
+2:36 The same seconds from a home camera
+3:14 The 911 calls
+4:03 A patrol car on another street hears it
+5:27 Part 2 - Where Is the Gun?
+7:25 Beside the white GMC
+9:37 The four who fired
+12:19 The police radio
+14:10 Part 3 - Forty-One Seconds
+15:13 The city's gunshot sensors
+17:15 Part 4 - Two Files
+18:21 Part 5 - No Charges""",
+  "sources": ["Civilian Office of Police Accountability (COPA), log 2024-0003052: body-worn camera, in-car and third-party video, OEMC police radio and 911 calls, ShotSpotter recordings, Chicago Police Department case, crash and tactical response reports, press statement of April 9, 2024",
+              "Statements and later events as reported by WTTW News, the Chicago Sun-Times, ABC7 Chicago, WBEZ, CBS News Chicago and NBC 5 Chicago"],
+  "links": [],
+ },
+ {
+  "slug": "chicago-officer-ella-french-traffic-stop-2021",
+  "vid": "uui_6ieNf9g", "len": "16:49",
+  "title": "Chicago: Officer Ella French Killed, Officer Carlos Yanez Jr. Wounded at a Traffic Stop, the Bodycam (August 7, 2021)",
+  "short": "He Shot Two Chicago Officers at a Traffic Stop. The Bodycam Shows What Happened Next",
+  "meta": "Chicago, August 7, 2021: an expired plate stop at 63rd and Bell in West Englewood. Officer Ella French was killed and Officer Carlos Yanez Jr. wounded. Body cameras, neighbors' cameras, ShotSpotter and radio from COPA.",
+  "facts": [("Date", "August 7, 2021"), ("Place", "63rd Street and Bell Avenue, West Englewood, Chicago, Illinois"), ("Agency", "Chicago Police Department; reviewed by the Civilian Office of Police Accountability (COPA)"),
+            ("Outcome", "Officer Ella French, 29, was killed; Officer Carlos Yanez Jr. survived; Emonte Morgan was convicted of her murder and sentenced to life without parole")],
+  "story": [
+   "At about 9:06 p.m. on August 7, 2021, three Chicago police officers stopped a small SUV near 63rd Street and Bell Avenue in West Englewood for an expired license plate. The officers asked everyone about guns; the answer from the car was no. A back-seat passenger would not put down his phone. When the driver broke away and ran, Officer Joshua Blas chased him down Bell Avenue and heard the shots behind him. Within three minutes, two officers had been shot.",
+   "Our video uses the record COPA released in June 2026: the body cameras of Officers Ella French, Carlos Yanez Jr. and Joshua Blas, the responding officers' cameras, neighbors' cameras, ShotSpotter audio and the police radio. COPA found that Officer Blas's use of deadly force was objectively reasonable, necessary and proportional. The moment the officers were shot, any wound and any medical care are not shown.",
+  ],
+  "status": "Officer Ella French, 29, died that night. Officer Carlos Yanez Jr. survived with lasting injuries. On March 5, 2024, a jury convicted Emonte Morgan of the murder of Officer French and the attempted murder of Officers Yanez and Blas; in September 2024 he was sentenced to life in prison without parole. Eric Morgan pleaded guilty to gun and obstruction charges in October 2023 and was sentenced to seven years. Jamel Danzy, who bought the gun in Hammond, Indiana, as a straw purchaser, was sentenced to 30 months in federal prison.",
+  "chapters": """0:00 Shots on 63rd Street
+0:51 Part 1 - The Plate
+3:21 Part 2 - The Phone
+6:57 Part 3 - Ten One
+7:48 Part 4 - 6320 South Bell
+13:24 Part 5 - Nine Thirty
+14:09 Part 6 - The Gun
+14:59 Part 7 - What Went Right
+15:42 Part 8 - After""",
+  "sources": ["Civilian Office of Police Accountability (COPA), log 2021-0003097: Final Summary Report (approved May 30, 2023), body-worn camera video, third-party business and residence video, OEMC police radio, ShotSpotter audio, Chicago Police Department reports, COPA press release of June 17, 2026",
+              "Court outcomes as reported by ABC7 Chicago, WTTW News, the Chicago Sun-Times, WBEZ and NBC 5 Chicago",
+              "The straw purchase case as reported by WTTW News and NBC 5 Chicago and announced by the U.S. Attorney's Office for the Northern District of Illinois"],
+  "links": [],
+ },
+ {
+  "slug": "memphis-officer-shot-traffic-stop-manhunt-2026",
+  "vid": "TtclM5BsBqQ", "len": "18:12",
+  "title": "Memphis: Officer Oscar Torres-Molina Shot at a Traffic Stop, the Manhunt and the Bodycam (February 26, 2026)",
+  "short": "He Shot a Memphis Cop in the Face. The Bodycam Shows What Happened Next",
+  "meta": "Memphis, February 26, 2026: Officer Oscar Torres-Molina was shot at a traffic stop in Parkway Village, and a manhunt crossed Tennessee and Arkansas. His body camera, police radio, US Marshals and the courtroom.",
+  "facts": [("Date", "February 26, 2026"), ("Place", "Parkway Village, Memphis, Tennessee"), ("Agency", "Memphis Police Department; manhunt with the TBI, state troopers, the Memphis Safe Task Force and the US Marshals"),
+            ("Outcome", "Officer Torres-Molina survived; the man charged is presumed innocent and the case had not gone to trial when the video was made")],
+  "story": [
+   "On February 26, 2026, a Memphis police officer pulled over a white Nissan Maxima in Parkway Village. He found a gun on the driver, took it, and put it back in the car. He never saw the second one. One shot later, Officer Oscar Torres-Molina was on the ground and the man in the safety vest was gone.",
+   "Memphis police, the Tennessee Bureau of Investigation, state troopers, the federal Memphis Safe Task Force and the US Marshals went looking for him across Tennessee and Arkansas. Our video tells the whole story through the officer's own body camera, the police radio, the US Marshals, the neighbors, the police union, the courtroom and the district attorney.",
+  ],
+  "status": "Officer Oscar Torres-Molina survived. The man charged in this shooting is presumed innocent unless proven guilty in court; the case had not gone to trial when the video was made (November 2026).",
+  "chapters": """0:00 "Was it always scratched off like that?"
+1:29 The Stop
+4:26 The First Night
+8:01 Nowhere
+11:29 The Attic
+14:30 The Video
+17:05 Where It Stands""",
+  "sources": ["Memphis Police Department public statements and body-worn camera video (released May 12, 2026)",
+              "US Marshals Service, Western District of Tennessee; Tennessee Bureau of Investigation; Shelby County District Attorney's Office",
+              "Reporting by WMC Action News 5, WREG News Channel 3, ABC24 Memphis, FOX13 Memphis, WSMV 4, WKRN News 2, KSLA News 12, the Commercial Appeal and Police1"],
+  "links": [],
+ },
+ {
+  "slug": "superior-wisconsin-officer-shot-three-times-2025",
+  "vid": "egHyVrlc9PI", "len": "19:02",
+  "title": "Superior, Wisconsin: Officer Shot Three Times at a Traffic Stop, Van Crashes Into a School, the Bodycam (December 7, 2025)",
+  "short": "He Shot an Officer Three Times. The Bodycam Shows What Happened Next",
+  "meta": "Superior, Wisconsin, December 7, 2025: an officer was shot three times at a traffic stop and one round knocked out her radio. Bodycam, squad camera, 911 and school video of the van that crashed into Superior Middle School.",
+  "facts": [("Date", "December 7, 2025"), ("Place", "Superior, Wisconsin"), ("Agency", "Superior Police Department"),
+            ("Outcome", "The officer survived; Dylan Wallace, 28, is charged and presumed innocent; no trial date had been reported when the video was made")],
+  "story": [
+   "A Superior, Wisconsin police officer was shot three times at a traffic stop on December 7, 2025, and one round knocked out her radio, so nobody heard her call for help. Police say she returned fire, and a second officer, Ben Olson, ran toward the shots on foot.",
+   "Our video uses the police body camera, the squad camera, the 911 and dispatch audio and the school surveillance video released by the Superior Police Department on January 29, 2026. It shows the stop, the gunfire, the snowbank crash and the van that crashed into Superior Middle School, where the accused stayed in a classroom for about four hours before he walked out and surrendered.",
+  ],
+  "status": "Dylan Wallace, 28, is charged with attempted first-degree intentional homicide, strangulation and suffocation, firing a gun in a school zone and criminal damage to property. He is presumed innocent; no trial date had been reported when the video was made.",
+  "chapters": """0:00 Officer shot at a traffic stop - the dash cam
+2:03 The snowbank crash, the 911 call and the dispatch
+6:09 The traffic stop on her bodycam
+10:05 The van at Superior Middle School
+12:34 Four hours inside the school
+14:15 The charges against Dylan Wallace""",
+  "sources": ["Superior Police Department critical incident briefing and video release (January 29, 2026, narrated by Sgt. Bradley Jago)",
+              "December 7, 2025 news conference (Mayor Jim Paine, Chief Paul Winterscheidt)",
+              "The criminal complaint as reported by the Superior Telegram, FOX 9, FOX 21 and Northern News Now; WCCO, WFRV"],
+  "links": [],
+ },
+ {
+  "slug": "boyd-minnesota-swat-farm-standoff-2024",
+  "vid": "8uVtMK8cuGY", "len": "20:29",
+  "title": "Boyd, Minnesota: SWAT Team Fired On During a Farm Standoff, the Bodycam and Drone (September 14, 2024)",
+  "short": "He Shot at a SWAT Team. The Bodycam Shows What Happened Next",
+  "meta": "Boyd, Minnesota, September 14-15, 2024: a welfare check became an all-night farm standoff. He fired at the SWAT team on the stairs and at an armored vehicle. SWAT bodycam, squad cameras, radio and thermal drone.",
+  "facts": [("Date", "September 14-15, 2024"), ("Place", "A farm near Boyd, Yellow Medicine County, Minnesota"), ("Agency", "Yellow Medicine County Sheriff's Office; reviewed by the Minnesota Bureau of Criminal Apprehension"),
+            ("Outcome", "No officer was hurt; Kasey Paul Willander, 27, survived, pleaded guilty to attempted first-degree murder of a peace officer and was sentenced to 210 months")],
+  "story": [
+   "On Saturday, September 14, 2024, a relative asked the Yellow Medicine County Sheriff's Office in Minnesota to check on a 27-year-old man. By evening he was on a farm near Boyd with a long gun, two people were locked inside the house, and he had walked into the attached garage. At 11:47 PM he fired from the second floor at the SWAT team on the stairs. At 6:17 the next morning he came out of the garage and fired at an armored vehicle with five officers inside.",
+   "Our video uses the record released by the sheriff's office: the SWAT body cameras inside the house, the squad car cameras, the police radio and loudspeaker on the roads around it, the sheriff's drone with its thermal camera, and the body cameras of the deputies at the armored vehicle. The BCA says eight officers used force: two fired guns and six fired less-lethal and pepper-ball rounds.",
+  ],
+  "status": "No officer was hurt. Kasey Paul Willander, 27, of Clarkfield, was hit, given first aid and flown to Hennepin County Medical Center; he survived. He was charged with five counts of attempted first-degree murder of a peace officer and other counts. On May 21, 2025 he pleaded guilty to one count of attempted first-degree murder of a peace officer; the other counts were dismissed. On June 25, 2025 he was sentenced to 210 months in prison.",
+  "chapters": """0:00 Cold open: shots on the second floor
+1:26 Part 1 - A Welfare Check
+5:04 Part 2 - The Stairs
+14:29 Part 3 - The Long Night
+15:14 Part 4 - Six Sixteen
+18:28 Part 5 - What the Records Show
+19:41 Part 6 - The Deal""",
+  "sources": ["Yellow Medicine County Sheriff's Office: body-worn camera, squad car and drone video released to the public",
+              "Yellow Medicine County District Court record, case 87-CR-24-362, and the criminal complaint",
+              "Minnesota Bureau of Criminal Apprehension announcement on the use of force",
+              "Reports by KSTP, MPR News, WCCO, FOX 9, Marshall Radio and the Marshall Independent"],
+  "links": [],
+ },
 ]
 
 e = html.escape
